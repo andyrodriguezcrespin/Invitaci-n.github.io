@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>XV Años - Domenica Rodríguez</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Georgia, serif;
+    background:linear-gradient(180deg,#063d21,#1d6b40,#d4af37);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    overflow:hidden;
+}
+
+/* Luciérnagas */
+.firefly{
+    position:fixed;
+    width:8px;
+    height:8px;
+    background:#FFD700;
+    border-radius:50%;
+    box-shadow:0 0 10px #FFD700,0 0 20px #FFD700;
+    animation:volar 12s linear infinite, brillar 2s ease-in-out infinite;
+}
+
+.firefly:nth-child(1){left:10%;animation-delay:0s;}
+.firefly:nth-child(2){left:25%;animation-delay:2s;}
+.firefly:nth-child(3){left:40%;animation-delay:4s;}
+.firefly:nth-child(4){left:60%;animation-delay:1s;}
+.firefly:nth-child(5){left:75%;animation-delay:3s;}
+.firefly:nth-child(6){left:90%;animation-delay:5s;}
+
+@keyframes volar{
+0%{transform:translateY(100vh) translateX(0);}
+50%{transform:translateY(40vh) translateX(40px);}
+100%{transform:translateY(-20vh) translateX(-30px);}
+}
+
+@keyframes brillar{
+0%,100%{opacity:.3;transform:scale(.8);}
+50%{opacity:1;transform:scale(1.6);}
+}
+
+/* Tarjeta */
+.tarjeta{
+    width:90%;
+    max-width:750px;
+    background:rgba(0,0,0,.45);
+    border:4px solid gold;
+    border-radius:25px;
+    padding:35px;
+    text-align:center;
+    box-shadow:0 0 30px gold;
+    position:relative;
+    z-index:2;
+}
+
+h2{
+    color:#98FB98;
+    font-size:30px;
+}
+
+h1{
+    color:#FFD700;
+    font-size:52px;
+    margin:15px 0;
+}
+
+.frase{
+    font-size:22px;
+    font-style:italic;
+    color:#FFF8DC;
+    margin-bottom:25px;
+}
+
+.info{
+    margin:25px 0;
+    background:rgba(255,255,255,.1);
+    padding:20px;
+    border-radius:15px;
+}
+
+.info p{
+    margin:10px 0;
+    font-size:20px;
+}
+
+.boton{
+    display:inline-block;
+    margin-top:20px;
+    padding:15px 30px;
+    background:#FFD700;
+    color:#0b4d2a;
+    text-decoration:none;
+    border-radius:40px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.boton:hover{
+    background:white;
+}
+
+footer{
+    margin-top:25px;
+    color:#FFF8DC;
+}
+</style>
+
+</head>
+<body>
+
+<div class="firefly"></div>
+<div class="firefly"></div>
+<div class="firefly"></div>
+<div class="firefly"></div>
+<div class="firefly"></div>
+<div class="firefly"></div>
+
+<div class="tarjeta">
+
+<h2>✨ Mis XV Años ✨</h2>
+
+<h1>Domenica Rodríguez</h1>
+
+<p class="frase">
+"Los sueños se hacen realidad cuando creemos en ellos."
+</p>
+
+<p>
+Con la bendición de Dios y el amor de mi familia,
+te invito a compartir una noche mágica inspirada en
+<b>La Princesa y el Sapo</b>.
+</p>
+
+<div class="info">
+<p>📅 <b>Fecha:</b> 15 de agosto de 2026</p>
+<p>🕖 <b>Hora:</b> 7:00 p.m.</p>
+<p>📍 <b>Lugar:</b> Coop. 14 de Febrero, Mz B Solar 12 (Terraza Fajardo)</p>
+</div>
+
+<a class="boton" href="https://maps.app.goo.gl/YB8MevJ6HEsQPd2j9?g_st=aw" target="_blank">
+📍 Ver ubicación en Google Maps
+</a>
+
+<footer>
+👑 ¡Te esperamos para vivir una noche inolvidable! 🐸✨
+</footer>
+
+</div>
+
+</body>
+</html>
